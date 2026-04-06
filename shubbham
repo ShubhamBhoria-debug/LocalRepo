@@ -10,6 +10,7 @@ with open("data.csv",'w',newline='') as f:
     fobj=csv.DictWriter(f,fieldnames=["name","age"])
     fobj.writeheader()
     fobj.writerows(data)
+with open("data.csv",'r',newline='') as f:
 
 
     
